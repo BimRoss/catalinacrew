@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Catalina Crew™ — Live to Tell the Tale</title>
+    <meta name="description" content="Private fast crossings to Catalina, yacht charters, eFoil lessons, and marine services out of Marina del Rey, California." />
+    <meta property="og:title" content="Catalina Crew™ — Live to Tell the Tale" />
+    <meta property="og:description" content="Private fast crossings to Catalina, yacht charters, eFoil lessons, and marine services out of Marina del Rey, California." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://catalinacrew.makeacompany.ai" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: dark;
+        --ink: #061018;
+        --ink-2: #0a1825;
+        --ink-3: #0f2336;
+        --foam: #f4f6f3;
+        --foam-muted: rgba(244, 246, 243, 0.72);
+        --foam-subtle: rgba(244, 246, 243, 0.55);
+        --teal: #3ad6c8;
+        --teal-strong: #5aeadc;
+        --sunrise: #ff8a5b;
+        --magenta: #ff5fa2;
+        --gold: #ffd24c;
+        --border: rgba(244, 246, 243, 0.08);
+        --rainbow: linear-gradient(90deg, var(--magenta), var(--sunrise), var(--gold), var(--teal), #6aa9ff);
+        --display-font: "Bebas Neue", "Impact", "Oswald", sans-serif;
+        --body-font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        font-family: var(--body-font);
+        background: var(--ink);
+        color: var(--foam);
+        -webkit-font-smoothing: antialiased;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+
+      a { color: var(--teal-strong); text-decoration: none; transition: color 120ms ease-out; }
+      a:hover { color: var(--foam); }
+      a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; border-radius: 4px; }
+
+      /* ---------- HERO ---------- */
+      .hero {
+        position: relative;
+        min-height: 100svh;
+        padding: 5rem 1.5rem 4rem;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        background:
+          radial-gradient(1100px 600px at 50% 110%, rgba(58, 214, 200, 0.32), transparent 60%),
+          radial-gradient(900px 500px at 20% 10%, rgba(255, 95, 162, 0.16), transparent 60%),
+          radial-gradient(900px 500px at 80% 0%, rgba(255, 210, 76, 0.10), transparent 60%),
+          linear-gradient(180deg, #04101a 0%, #061018 55%, #0a1f2e 100%);
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: auto 0 0 0;
+        height: 3px;
+        background: var(--rainbow);
+        opacity: 0.6;
+      }
+
+      .hero-inner {
+        position: relative;
+        max-width: 60rem;
+        z-index: 1;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--teal-strong);
+        margin: 0 0 1.75rem;
+      }
+      .eyebrow::before, .eyebrow::after {
+        content: "";
+        width: 28px;
+        height: 1px;
+        background: rgba(58, 214, 200, 0.5);
+      }
+
+      h1.wordmark {
+        font-family: var(--display-font);
+        font-weight: 400;
+        font-size: clamp(3.2rem, 12vw, 8rem);
+        line-height: 0.92;
+        letter-spacing: 0.02em;
+        margin: 0 0 1rem;
+        background: var(--rainbow);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        filter: drop-shadow(0 6px 30px rgba(58, 214, 200, 0.18));
+      }
+
+      .tagline {
+        font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: var(--foam);
+        margin: 0 0 0.4rem;
+      }
+      .sub {
+        font-size: 0.95rem;
+        color: var(--foam-muted);
+        margin: 0 0 2.5rem;
+      }
+
+      .cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        justify-content: center;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.95rem 1.6rem;
+        font-family: var(--body-font);
+        font-weight: 600;
+        font-size: 0.95rem;
+        letter-spacing: 0.02em;
+        border-radius: 999px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: transform 120ms ease-out, box-shadow 120ms ease-out, background 120ms ease-out, color 120ms ease-out;
+      }
+      .btn-primary {
+        background: var(--teal);
+        color: var(--ink);
+        box-shadow: 0 10px 32px -10px rgba(58, 214, 200, 0.7);
+      }
+      .btn-primary:hover { background: var(--teal-strong); color: var(--ink); transform: translateY(-1px); }
+      .btn-ghost {
+        background: transparent;
+        color: var(--foam);
+        border-color: rgba(244, 246, 243, 0.22);
+      }
+      .btn-ghost:hover { border-color: var(--foam); color: var(--foam); }
+
+      /* ---------- SECTIONS ---------- */
+      section {
+        padding: 5rem 1.5rem;
+        max-width: 68rem;
+        margin: 0 auto;
+      }
+      section > h2 {
+        font-family: var(--display-font);
+        font-weight: 400;
+        font-size: clamp(2rem, 5vw, 3rem);
+        letter-spacing: 0.04em;
+        line-height: 1;
+        margin: 0 0 0.6rem;
+        color: var(--foam);
+      }
+      section > .section-lede {
+        font-size: 1rem;
+        color: var(--foam-muted);
+        margin: 0 0 2.5rem;
+        max-width: 38rem;
+      }
+
+      /* ---------- OFFERINGS GRID ---------- */
+      .offerings {
+        display: grid;
+        gap: 1rem;
+        grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+      }
+      .card {
+        position: relative;
+        padding: 1.6rem 1.5rem 1.75rem;
+        background: linear-gradient(160deg, var(--ink-2), var(--ink-3));
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        overflow: hidden;
+        transition: transform 160ms ease-out, border-color 160ms ease-out;
+      }
+      .card:hover { transform: translateY(-3px); border-color: rgba(58, 214, 200, 0.35); }
+      .card::after {
+        content: "";
+        position: absolute;
+        left: 0; right: 0; top: 0;
+        height: 2px;
+        background: var(--rainbow);
+        opacity: 0.55;
+      }
+      .card h3 {
+        font-family: var(--display-font);
+        font-weight: 400;
+        font-size: 1.4rem;
+        letter-spacing: 0.05em;
+        margin: 0 0 0.3rem;
+        color: var(--teal-strong);
+      }
+      .card .price {
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--foam-subtle);
+        margin: 0 0 1rem;
+      }
+      .card p {
+        font-size: 0.95rem;
+        color: var(--foam-muted);
+        margin: 0;
+      }
+
+      /* ---------- FOUNDATION STRIPE ---------- */
+      .foundation {
+        margin: 1rem 1.5rem;
+        max-width: 68rem;
+        margin-inline: auto;
+        padding: 2.25rem 2rem;
+        background:
+          radial-gradient(500px 200px at 0% 0%, rgba(255, 95, 162, 0.18), transparent 60%),
+          radial-gradient(500px 200px at 100% 100%, rgba(58, 214, 200, 0.18), transparent 60%),
+          var(--ink-2);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        display: grid;
+        gap: 0.75rem;
+      }
+      .foundation .eyebrow { margin: 0; }
+      .foundation h3 {
+        font-family: var(--display-font);
+        font-weight: 400;
+        font-size: clamp(1.5rem, 3.5vw, 2rem);
+        letter-spacing: 0.03em;
+        margin: 0;
+      }
+      .foundation p {
+        color: var(--foam-muted);
+        margin: 0;
+        max-width: 42rem;
+      }
+
+      /* ---------- CONTACT ---------- */
+      .contact {
+        text-align: center;
+      }
+      .contact-grid {
+        display: grid;
+        gap: 1.25rem;
+        grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+        margin-top: 1rem;
+      }
+      .contact-grid div {
+        padding: 1.5rem 1rem;
+        background: var(--ink-2);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+      }
+      .contact-grid .label {
+        font-size: 0.7rem;
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--foam-subtle);
+        margin-bottom: 0.5rem;
+      }
+      .contact-grid .value {
+        font-size: 1.05rem;
+        font-weight: 500;
+        color: var(--foam);
+      }
+
+      /* ---------- FOOTER ---------- */
+      footer {
+        padding: 2.5rem 1.5rem 3rem;
+        text-align: center;
+        color: var(--foam-subtle);
+        font-size: 0.85rem;
+        border-top: 1px solid var(--border);
+        margin-top: 3rem;
+      }
+      footer .flag {
+        font-family: var(--display-font);
+        letter-spacing: 0.08em;
+        font-size: 1rem;
+        color: var(--foam-muted);
+        margin-bottom: 0.4rem;
+      }
+
+      @media (max-width: 600px) {
+        section { padding: 3.5rem 1.25rem; }
+        .hero { padding: 4rem 1.25rem 3rem; }
+        .foundation { padding: 1.75rem 1.5rem; margin-inline: 1.25rem; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Marina del Rey · California</p>
+        <h1 class="wordmark">Catalina Crew<sup style="font-size:0.3em;">™</sup></h1>
+        <p class="tagline">Live to Tell the Tale.</p>
+        <p class="sub">Private fast crossings to Catalina, yacht charters, eFoil lessons, and marine services.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="tel:+13104941847">Book a Crossing</a>
+          <a class="btn btn-ghost" href="https://instagram.com/catalinacrew" target="_blank" rel="noopener">@catalinacrew</a>
+        </div>
+      </div>
+    </header>
+
+    <section id="offerings">
+      <h2>On the Water</h2>
+      <p class="section-lede">
+        A 28-foot power catamaran, twin Yamahas, Marina del Rey to Avalon in under an hour.
+        Plus a fleet of charters and the only electric surfboard lessons on this stretch of coast.
+      </p>
+      <div class="offerings">
+        <div class="card">
+          <h3>Island Ferry</h3>
+          <p class="price">From $750 · 2 hr</p>
+          <p>Private fast crossing on a 28′ center-console power cat. Sub-1-hour to Catalina, on your schedule.</p>
+        </div>
+        <div class="card">
+          <h3>Yacht Charters</h3>
+          <p class="price">From $1,800 · 4 hr</p>
+          <p>Catamarans, party boats, and Newport Beach yachts with captain. Birthdays, sunset cruises, the works.</p>
+        </div>
+        <div class="card">
+          <h3>Duffy Cruises</h3>
+          <p class="price">From $350 · 2 hr</p>
+          <p>Slow rolls around the harbor. Bring snacks, bring a date, bring the dog.</p>
+        </div>
+        <div class="card">
+          <h3>eFoil Lessons</h3>
+          <p class="price">$300 · 1.5 hr</p>
+          <p>Awake electric surfboards with a coach who&apos;ll actually get you up on the first session.</p>
+        </div>
+        <div class="card">
+          <h3>Marine Services</h3>
+          <p class="price">By inquiry</p>
+          <p>Routine maintenance, subscription wash &amp; check, 24-hour emergency repairs.</p>
+        </div>
+        <div class="card">
+          <h3>YACHTCAST</h3>
+          <p class="price">Podcast</p>
+          <p>Captain Sean&apos;s podcast about the boats, the people, and the stories worth telling.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="foundation">
+      <p class="eyebrow">501(c)(3)</p>
+      <h3>The Catalina Crew Foundation</h3>
+      <p>
+        Free water-access experiences for under-served, neurodivergent, and underrepresented kids — plus ocean
+        environmental education. The boats earn it, the foundation gives it away.
+        <a href="https://www.catalinacrew.com/foundation" target="_blank" rel="noopener">Learn more →</a>
+      </p>
+    </div>
+
+    <section class="contact" id="contact">
+      <h2>Get Aboard</h2>
+      <p class="section-lede" style="margin-inline: auto;">
+        Text Captain Sean for charters, lessons, or just to ask if the swell&apos;s any good today.
+      </p>
+      <div class="contact-grid">
+        <div>
+          <div class="label">Captain Sean</div>
+          <div class="value"><a href="tel:+13104941847">(310) 494-1847</a></div>
+        </div>
+        <div>
+          <div class="label">Instagram</div>
+          <div class="value"><a href="https://instagram.com/catalinacrew" target="_blank" rel="noopener">@catalinacrew</a></div>
+        </div>
+        <div>
+          <div class="label">Marina</div>
+          <div class="value">Marina del Rey, CA</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="flag">⚓ Live to Tell the Tale.</div>
+      <div>© Catalina Crew™ · <a href="https://www.catalinacrew.com" target="_blank" rel="noopener">catalinacrew.com</a></div>
+    </footer>
+  </body>
+</html>
