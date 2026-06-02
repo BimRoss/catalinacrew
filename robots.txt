@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://catalinacrew.makeacompany.ai/sitemap.xml

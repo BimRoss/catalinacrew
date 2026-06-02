@@ -3,12 +3,40 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Catalina Crew™ — Live to Tell the Tale</title>
-    <meta name="description" content="Private fast crossings to Catalina, yacht charters, eFoil lessons, and marine services out of Marina del Rey, California." />
-    <meta property="og:title" content="Catalina Crew™ — Live to Tell the Tale" />
-    <meta property="og:description" content="Private fast crossings to Catalina, yacht charters, eFoil lessons, and marine services out of Marina del Rey, California." />
+    <title>catalinacrew — makeacompany.ai</title>
+    <meta name="description" content="Catalina Crew — private fast crossings to Catalina Island, yacht charters, Duffy cruises, eFoil lessons, and marine services out of Marina del Rey, California. Live to Tell the Tale." />
+    <meta property="og:title" content="catalinacrew — makeacompany.ai" />
+    <meta property="og:description" content="Catalina Crew — private fast crossings to Catalina Island, yacht charters, Duffy cruises, eFoil lessons, and marine services out of Marina del Rey, California. Live to Tell the Tale." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://catalinacrew.makeacompany.ai" />
+    <link rel="canonical" href="https://catalinacrew.makeacompany.ai" />
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-29N1GMQ3NE"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-29N1GMQ3NE');
+
+      // Synthetic health event: one non-interaction ping per browser session.
+      try {
+        var gaHealthKey = 'ga_health_ping_sent';
+        if (!sessionStorage.getItem(gaHealthKey)) {
+          var gaDebug = window.location.search.indexOf('ga_debug=1') !== -1;
+          gtag('event', 'ga_health_ping', {
+            event_category: 'observability',
+            event_label: 'frontend_boot',
+            non_interaction: true,
+            debug_mode: gaDebug
+          });
+          sessionStorage.setItem(gaHealthKey, '1');
+        }
+      } catch (err) {
+        // Ignore storage restrictions in private/locked-down browser contexts.
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
